@@ -1,8 +1,28 @@
-# Astro Starter Kit: Minimal
+# Astro Starter Kit: MyAstro
+
+## Description
+
+This is a custom Astro starter template that includes:
+
+- **PNPM** as the package manager
+- **TypeScript** configured
+- **ESLint** with TypeScript support
+- **Prettier** for code formatting
+- **Commitlint** for commit message validation
+- **lefthook** for git hooks (format on pre-commit, lint on pre-push)
+- **Tailwind CSS** for styling
+
 
 ```sh
-pnpm create astro@latest -- --template minimal
+pnpm create astro@latest -- --template wcervini/myastro
 ```
+
+
+```sh
+pnpm dlx install lefthook
+```
+
+
 
 > 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
 

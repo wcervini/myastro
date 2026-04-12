@@ -1,0 +1,42 @@
+{
+  "name": "astro-example",
+  "type": "module",
+  "author": "Walter Cervini",
+  "email": "wcervini@gmail.com",
+  "version": "0.0.1",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "format": "prettier --write \"**/*.{js,ts,md,astro,json}\"",
+    "format:check": "prettier --check \"**/*.{js,ts,md,astro,json}\"",
+    "commitlint": "commitlint --edit",
+    "release": "cross-env LEFTHOOK=0 semantic-release"
+  },
+  "dependencies": {
+    "astro": "^6.1.5"
+    
+  },
+  "devDependencies": {
+   "lefthook": "^2.1.5",
+    "prettier": "^3.8.1",
+    "prettier-plugin-astro": "^0.14.1",
+    "@commitlint/cli": "^20.5.0",
+    "@commitlint/config-conventional": "^20.5.0",
+    "@commitlint/types": "^20.5.0",
+    "@semantic-release/changelog": "^6.0.3",
+    "@semantic-release/commit-analyzer": "^13.0.1",
+    "@semantic-release/git": "^10.0.1",
+    "@semantic-release/npm": "^13.1.5",
+    "@semantic-release/release-notes-generator": "^14.1.0",
+    "cross-env": "^7.0.3",
+    "@types/node": "^25.5.2",
+    "semantic-release": "^25.0.3",
+    "semver": "^7.7.4",    
+    "typescript": "^6.0.2"
+  }
+}

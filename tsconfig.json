@@ -1,0 +1,21 @@
+{
+  "extends": "astro/tsconfigs/strict",
+  "include": [".astro/types.d.ts", "**/*", ".releaserc", ".commitlintrc"],
+  "exclude": ["dist"],
+  "compilerOptions": {
+    "plugins": [
+      {}
+    ],
+    "paths": {
+      "@components/*": ["./src/components/*"],
+      "@layouts/*": ["./src/layouts/*"],
+      "@pages/*": ["./src/pages/*"],
+      "@db/*": ["./src/db/*"],
+      "@types/*": ["./src/types/*"],
+      "@utils/*": ["./src/utils/*"],
+      "@assets/*": ["./src/assets/*"],
+      "@content/*": ["./src/content/*"],
+      "@partials/*": ["./src/partials/*"]
+    }
+  }
+}

@@ -6,7 +6,7 @@ commit-msg:
 pre-commit:
   commands:
     format:
-      run: pnpm 
+      run: pnpm format && git add {staged_files}
 
 pre-push:
   commands:

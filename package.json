@@ -18,7 +18,7 @@
     "release": "cross-env LEFTHOOK=0 semantic-release"
   },
   "dependencies": {
-    "astro": "^6.1.5"
+    "astro": "^6.4.6"
     
   },
   "devDependencies": {
